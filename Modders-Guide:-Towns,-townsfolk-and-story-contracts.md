@@ -22,7 +22,7 @@
   - They work with BurstPQS.
   - Quads that were built before the mask existed are re-scattered automatically.
 
-### Trade routes, gathering and workshops (added round 12)
+### Trade routes, gathering and workshops
 Each town's `XENO_MARKET` should **sell** what the town makes cheaply and **buy** what other towns make dearly; the
 difference is the player's profit for carrying it. The trade window shows, under each good for sale, what it fetches at
 markets the player has already traded at ("Fetches 9 at Highvale, 10 at Ruunsul").
